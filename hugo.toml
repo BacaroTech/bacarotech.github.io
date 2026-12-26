@@ -181,8 +181,9 @@ URL = '/search'
 weight = 99
 
 [[languages.it.menus.footer]]
-name = 'Privacy'
-URL = '/privacy/'
+identifier = "privacy"
+name = "Privacy e Cookie Policy"
+URL = "/privacy/"
 weight = 1
 
 #  [[languages.it.menus.header]]
